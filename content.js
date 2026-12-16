@@ -380,7 +380,9 @@ window.PORTFOLIO = {
       "cover": "video",
       "coverText": "03 ▷",
       "youtubeId": "lYeDnV61nvA",
-      "description": "Ein Schulprojekt, das wir zu viert realisiert haben. Konzept und Dreh entstanden gemeinsam im Team, die Bearbeitung hat jede Person für sich übernommen. Die Musik stammt von zwei Künstlern und ist urheberrechtlich geschützt.",
+      "role": "Schnitt · Sound · Colorgrading",
+      "year": "2024",
+      "description": "Ein Schulprojekt, das wir zu viert realisiert haben. Planung und Dreh haben wir gemeinsam in der Gruppe umgesetzt. Schnitt, Sound und Colorgrading dieser Version habe ich selbst gemacht. Die Musik stammt von zwei Künstlern und ist urheberrechtlich geschützt.",
       "url": "https://youtu.be/lYeDnV61nvA",
       "urlLabel": "Auf YouTube ansehen ↗"
     },
