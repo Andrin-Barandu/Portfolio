@@ -508,7 +508,7 @@
       showWindow(
         id,
         "About — Andrin",
-        `<article class="content-page">${safeURL(data.aboutImage) ? `<img class="about-photo" src="${safeURL(data.aboutImage)}" alt="${escape(data.name)}">` : '<div class="large-letter">ab.</div>'}<p class="eyebrow">Hallo, ich bin Andrin.</p><h1>${escape(data.intro)}</h1><p>${escape(data.about)}</p><div class="skill-tags">${data.categories.map((c) => `<span>${escape(c.name)}</span>`).join("")}</div>${timeline ? `<h2 class="about-heading">Werdegang</h2><ol class="timeline">${timeline}</ol>` : ""}${skillGroups ? `<h2 class="about-heading">Skills &amp; Tools</h2><div class="skill-groups">${skillGroups}</div>` : ""}<button class="primary" data-open="contact">Kontakt aufnehmen ↗</button></article>`,
+        `<article class="content-page">${safeURL(data.aboutImage) ? `<img class="about-photo" src="${safeURL(data.aboutImage)}" alt="${escape(data.name)}">` : '<div class="large-letter">ab.</div>'}<p class="eyebrow">Hallo, ich bin Andrin.</p><h1>${escape(data.intro)}</h1><p>${escape(data.about)}</p><div class="skill-tags">${data.categories.map((c) => `<span>${escape(c.name)}</span>`).join("")}</div>${data.story?.length ? `<h2 class="about-heading">Wie alles begann</h2>${data.story.map((t) => `<p>${escape(t)}</p>`).join("")}` : ""}${timeline ? `<h2 class="about-heading">Werdegang</h2><ol class="timeline">${timeline}</ol>` : ""}${skillGroups ? `<h2 class="about-heading">Skills &amp; Tools</h2><div class="skill-groups">${skillGroups}</div>` : ""}<button class="primary" data-open="contact">Kontakt aufnehmen ↗</button></article>`,
         { width: 560, height: 640 },
       );
     }

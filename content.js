@@ -6,6 +6,10 @@ window.PORTFOLIO = {
   "title": "Multimedia Designer / Mediamatiker",
   "intro": "Ideen in Bewegung. Gestaltung mit Perspektive.",
   "about": "Ich bin Andrin, Mediamatiker EFZ. Meine Lehre bei SANTIS Training AG habe ich 2025 abgeschlossen, zuletzt war ich in der Unternehmenskommunikation der EKZ für Video, Animation, Social Media und Print zuständig. Ich begleite Projekte gern von der ersten Idee über Kamera und Schnitt bis zum fertigen Design. Ab sofort verfügbar.",
+  "story": [
+    "Angefangen hat alles mit Minecraft-Videos, die ich für YouTube geschnitten habe. In meiner Lehre als Polymechaniker durfte ich dann Lernvideos machen. Als ich nach dem Lehrabbruch herausfand, dass ich genau das zu meinem Beruf machen kann, war die Wahl nicht schwierig.",
+    "Am wohlsten bin ich hinter der Kamera. Auf den Social-Media-Kanälen der EKZ habe ich aber auch vor der Kamera Spass gefunden. Am liebsten bin ich trotzdem beim Aufnehmen und im Schnitt."
+  ],
   "aboutImage": "assets/portrait.jpeg",
   "timeline": [
     {
